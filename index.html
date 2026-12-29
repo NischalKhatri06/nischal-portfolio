@@ -3,72 +3,179 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nischal's Portfolio</title>
+    <meta name="description" content="Portfolio of Nischal Khatri, a Computer Engineering student interested in software development and building practical projects.">
+    <meta name="theme-color" content="#ffffff">
+    <title>Nischal Khatri | Computer Engineering Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
 <body>
-    <header>
-        <h1>Nischal Khatri</h1>
-        <p>Computer Engineering Student</p>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="nav-wrap">
+            <a class="brand" href="#home" aria-label="Nischal Khatri home">NK<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
     </header>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-    <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hello! My name is Nischal. I am a Computer Engineering student. I like learning about computers and making things using code.</p>
-            <p>I am still learning and trying to improve my programming skills by making small projects.</p>
+    <main id="main">
+        <section class="hero section-shell" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> COMPUTER ENGINEERING STUDENT</p>
+                <h1>Hi, I'm Nischal.<br><span>I build things with code.</span></h1>
+                <p class="hero-description">I’m a Computer Engineering student at IOE Pulchowk Campus, interested in software development and turning ideas into useful, well-built projects.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+                    <a class="button button-secondary" href="#contact">Contact me</a>
+                </div>
+                <div class="hero-links">
+                    <a href="https://github.com/NischalKhatri06" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="mailto:06nischal.kc@gmail.com">Email <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <aside class="hero-note" aria-label="Introduction">
+                <span class="note-mark">“</span>
+                <p>Curious by nature.<br>Always learning.<br>Focused on building.</p>
+                <span class="note-line"></span>
+                <span class="note-caption">BASED IN NEPAL</span>
+            </aside>
         </section>
 
-        <section id="skills">
-            <h2>My Skills</h2>
-            <ul>
-                <li>C and C++</li>
-                <li>Java</li>
-                <li>Python</li>
-                <li>HTML and CSS</li>
-                <li>JavaScript</li>
-                <li>React Native</li>
-            </ul>
-        </section>
-
-        <section id="projects">
-            <h2>My Projects</h2>
-
-            <div class="project">
-                <h3>PulchowkApp</h3>
-                <p>A mobile app for students with notes, clubs, posts and other features.</p>
-                <a href="https://github.com/NischalKhatri06/PulchowkApp">View Project</a>
+        <section class="content-section section-shell" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+                <h2>Getting to know me</h2>
             </div>
-
-            <div class="project">
-                <h3>Government Services Portal</h3>
-                <p>A website project that provides information about government services and job vacancies.</p>
-                <a href="https://github.com/NischalKhatri06/Hack-A-Week">View Project</a>
-            </div>
-
-            <div class="project">
-                <h3>Gravity Simulation</h3>
-                <p>A C++ project that shows how gravity affects different objects.</p>
-                <a href="https://github.com/NischalKhatri06/PhysicsEngineProject">View Project</a>
+            <div class="about-grid">
+                <div class="about-lead">
+                    <p class="large-copy">I enjoy understanding how things work and using that knowledge to create practical software.</p>
+                </div>
+                <div class="about-details">
+                    <p>I’m currently studying Computer Engineering at the Institute of Engineering, Pulchowk Campus. Through coursework and personal projects, I’ve been exploring programming, web development, mobile applications and problem-solving.</p>
+                    <p>I like learning by building: starting with an idea, working through the challenges and improving the result along the way. I’m looking forward to opportunities where I can contribute, learn from a team and grow as a developer.</p>
+                </div>
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact Me</h2>
-            <p>Email: <a href="mailto:06nischal.kc@gmail.com">06nischal.kc@gmail.com</a></p>
-            <p>GitHub: <a href="https://github.com/NischalKhatri06">NischalKhatri06</a></p>
+        <section class="content-section section-shell" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">02 / WHAT I WORK WITH</p>
+                <h2>Skills & technologies</h2>
+                <p class="section-intro">Technologies I have used in coursework and projects, and continue to develop my skills in.</p>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-number">01</span>
+                    <h3>Programming</h3>
+                    <ul class="skill-list"><li>C / C++</li><li>Python</li><li>Java</li></ul>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">02</span>
+                    <h3>Web development</h3>
+                    <ul class="skill-list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">03</span>
+                    <h3>Application development</h3>
+                    <ul class="skill-list"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-number">04</span>
+                    <h3>Tools & workflow</h3>
+                    <ul class="skill-list"><li>Git & GitHub</li><li>Visual Studio Code</li><li>Problem solving</li></ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section section-shell" id="projects">
+            <div class="section-heading project-heading">
+                <div>
+                    <p class="eyebrow">03 / SELECTED WORK</p>
+                    <h2>Projects I've worked on</h2>
+                    <p class="section-intro">A selection of academic and personal projects. Each one has helped me learn something new.</p>
+                </div>
+                <a class="text-link" href="https://github.com/NischalKhatri06" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-top"><span>01</span><span class="project-type">MOBILE APPLICATION</span></div>
+                    <h3>PulchowkApp</h3>
+                    <p>A student-focused mobile application designed to bring campus-related features such as notes, clubs, posts and communication into one place.</p>
+                    <ul class="tag-list"><li>React Native</li><li>Expo</li><li>Firebase</li></ul>
+                    <a class="project-link" href="https://github.com/NischalKhatri06/PulchowkApp" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top"><span>02</span><span class="project-type">ALGORITHM VISUALIZER</span></div>
+                    <h3>MazeLab</h3>
+                    <p>An interactive algorithm visualizer exploring maze generation, pathfinding and sorting algorithms through step-by-step visual output.</p>
+                    <ul class="tag-list"><li>React</li><li>JavaScript</li><li>Algorithms</li></ul>
+                    <a class="project-link" href="https://github.com/NischalKhatri06/MESH-generator-solver" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top"><span>03</span><span class="project-type">C++ PROJECT</span></div>
+                    <h3>Gravity Simulation</h3>
+                    <p>A C++ project that visualizes how gravity affects objects, helping explore basic physics concepts through simulation.</p>
+                    <ul class="tag-list"><li>C++</li><li>Simulation</li><li>Physics</li></ul>
+                    <a class="project-link" href="https://github.com/NischalKhatri06/PhysicsEngineProject" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+                </article>
+                <article class="project-card">
+                    <div class="project-top"><span>04</span><span class="project-type">WEB APPLICATION</span></div>
+                    <h3>Government Services Portal</h3>
+                    <p>A website concept focused on making information about government services and job vacancies easier to find.</p>
+                    <ul class="tag-list"><li>Web development</li><li>JavaScript</li></ul>
+                    <a class="project-link" href="https://github.com/NischalKhatri06/Hack-A-Week" target="_blank" rel="noopener noreferrer">View source code <span aria-hidden="true">↗</span></a>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section section-shell" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">04 / EDUCATION</p>
+                <h2>Academic background</h2>
+            </div>
+            <article class="education-card">
+                <div>
+                    <p class="education-date">UNDERGRADUATE</p>
+                    <h3>Institute of Engineering, Pulchowk Campus</h3>
+                    <p class="education-degree">Bachelor's in Computer Engineering</p>
+                </div>
+                <span class="education-location">Lalitpur, Nepal</span>
+            </article>
+            <div class="academic-highlight">
+                <span class="highlight-label">ACADEMIC HIGHLIGHT</span>
+                <p>NEB Grade 12 GPA: <strong>3.96</strong></p>
+            </div>
+        </section>
+
+        <section class="contact-section section-shell" id="contact">
+            <p class="eyebrow">05 / LET'S CONNECT</p>
+            <h2>Have an opportunity<br>or an idea in mind?</h2>
+            <p class="contact-copy">I’m open to connecting, discussing projects and exploring opportunities to learn and contribute.</p>
+            <div class="contact-actions">
+                <a class="button button-primary" href="mailto:06nischal.kc@gmail.com">Send me an email <span aria-hidden="true">↗</span></a>
+                <button class="button button-secondary copy-email" type="button" data-email="06nischal.kc@gmail.com">Copy email</button>
+            </div>
+            <p class="copy-feedback" aria-live="polite"></p>
         </section>
     </main>
 
-    <footer>
-        <p>Copyright 2026 Nischal Khatri</p>
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#home">NK<span>.</span></a>
+        <p>Designed and built by Nischal Khatri.</p>
+        <p>© <span id="current-year">2026</span> Nischal Khatri</p>
     </footer>
 </body>
 </html>
