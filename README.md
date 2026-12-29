@@ -1,14 +1,14 @@
 # Nischal Khatri — Portfolio
 
-A simple, responsive personal portfolio built with **HTML and CSS only**.
+A responsive personal portfolio built with HTML, CSS and vanilla JavaScript. The site uses a minimal light design with a muted green accent.
 
-## Preview locally
+## Run locally
 
 1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
+2. Open the project folder in your editor.
+3. Open `index.html` in a browser, or use the Live Server extension in VS Code.
 
-No build tools or dependencies are required.
+No build tools, frameworks or package installation are required.
 
 ## Project structure
 
@@ -17,20 +17,28 @@ nischal-portfolio/
 ├── index.html
 ├── css/
 │   └── style.css
+├── js/
+│   └── main.js
 ├── images/
 ├── assets/
 └── README.md
 ```
 
-## Customize it
+## Features
 
-- Update the introduction and About section in `index.html`.
-- Replace the sample project cards with your own projects.
-- Add your email address and LinkedIn profile.
-- Put images in the `images/` folder and reference them from the HTML.
-- Adjust colors, spacing, and typography in `css/style.css`.
+- Responsive layout for desktop, tablet and mobile.
+- Accessible navigation with a mobile menu.
+- Sections for introduction, about, skills, projects, education and contact.
+- Active navigation state while scrolling.
+- Subtle scroll reveal effects with reduced-motion support.
+- Copy-email interaction and automatically updated footer year.
 
 ## Built with
 
 - HTML5
 - CSS3
+- Vanilla JavaScript
+
+## Personalize
+
+Update the project descriptions and links in `index.html` as your work evolves. Keep your skills accurate, add a LinkedIn profile when ready, and include a resume link once you have a current PDF available.
