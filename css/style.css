@@ -96,9 +96,6 @@ button {
 }
 
 .site-nav a:hover,
-.site-nav a.active {
-    color: var(--green);
-}
 
 .site-nav .nav-contact {
     padding: 10px 16px;
@@ -112,6 +109,10 @@ button {
 .project-link span,
 .hero-links span {
     margin-left: 4px;
+}
+
+.menu-checkbox {
+    display: none;
 }
 
 .menu-toggle {
@@ -524,12 +525,6 @@ button {
     justify-content: center;
 }
 
-.copy-feedback {
-    min-height: 22px;
-    margin-top: 10px;
-    color: var(--green);
-    font-size: 12px;
-}
 
 .site-footer {
     display: flex;
@@ -550,16 +545,6 @@ button {
     font-size: 11px;
 }
 
-.reveal {
-    opacity: 0;
-    transform: translateY(16px);
-    transition: opacity 0.55s ease, transform 0.55s ease;
-}
-
-.reveal.visible {
-    opacity: 1;
-    transform: translateY(0);
-}
 
 @media (max-width: 850px) {
     .hero {
@@ -619,7 +604,7 @@ button {
         background: white;
     }
 
-    .site-nav.open {
+    .menu-checkbox:checked ~ .site-nav {
         display: flex;
     }
 
@@ -705,8 +690,4 @@ button {
         animation-duration: 0.01ms !important;
     }
 
-    .reveal {
-        opacity: 1;
-        transform: none;
-    }
 }
